@@ -8,3 +8,6 @@ Pillow==13.0.0
 gunicorn==26.2.0
 celery==5.7.0
 redis==8.2.1
+# kombu (транспорт Redis для Celery) импортирует packaging.version;
+# без явной зависимости воркер падает с ModuleNotFoundError
+packaging==26.4
